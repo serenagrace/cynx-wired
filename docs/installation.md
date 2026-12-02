@@ -41,8 +41,8 @@ After rebooting, `ls /sys/class/udc` should list one controller.
 ```bash
 sudo apt update
 sudo apt install git python3 python3-venv python3-pip
-git clone https://github.com/serenagrace/cynx.git ~/src/cynx
-cd ~/src/cynx
+git clone https://github.com/serenagrace/cynx-wired.git ~/src/cynx-wired
+cd ~/src/cynx-wired
 python3 --version                   # 3.13 or newer
 python3 -m venv env
 env/bin/python -m pip install -e .
