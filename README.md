@@ -12,6 +12,11 @@ discovers the Pi on the local network, claims an authenticated session, and
 sends one controller step at a time. CyNX Wired owns the USB timing, stops input on
 request, and safely detaches when the client goes away.
 
+The repository is named `cynx-wired`. For compatibility with existing
+deployments, its Python package, `cynx` service, and protocol identity retain
+their current names. The separate [CyNX plugin](https://github.com/serenagrace/cynx)
+owns Cynthia's controller integration.
+
 ## What it does
 
 - Listens idle at boot; USB controller emulation starts only after an
